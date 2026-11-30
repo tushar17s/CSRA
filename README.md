@@ -102,16 +102,16 @@ it is not authentication or protection against direct API clients.
 ###                          SCREENSHOTS 
 
 
-<img width="1366" height="768" alt="Screenshot (288)" src="https://github.com/user-attachments/assets/b2b9ad3c-3a69-4ba3-b629-3f5c2f8f981e" />
+<img width="1366" height="714" alt="Screenshot (289)" src="https://github.com/user-attachments/assets/508ae394-2664-44c5-afa0-c85fb0d1b701" />
 
-<img width="1366" height="768" alt="Screenshot (289)" src="https://github.com/user-attachments/assets/9a3bfc58-12b3-4ef7-a54e-d0ef07f206cf" />
+<img width="1366" height="605" alt="Screenshot (290)" src="https://github.com/user-attachments/assets/b9070c84-795a-4391-b16c-4f272d806bb3" />
 
-<img width="1366" height="768" alt="Screenshot (290)" src="https://github.com/user-attachments/assets/11228c95-e5c1-4c4b-a8c0-b57a91690463" />
+<img width="1366" height="606" alt="Screenshot (291)" src="https://github.com/user-attachments/assets/af1a46d2-1d00-4f4c-bd26-f2c405e2e60f" />
 
-<img width="1366" height="768" alt="Screenshot (291)" src="https://github.com/user-attachments/assets/40cd5718-0e68-48b0-8992-775598a61d63" />
+<img width="1366" height="603" alt="Screenshot (292)" src="https://github.com/user-attachments/assets/40a7f033-fb39-4409-b9cb-303ce27a6ec2" />
 
-<img width="1366" height="768" alt="Screenshot (292)" src="https://github.com/user-attachments/assets/4eb9fc64-ad85-4b7c-8778-9c9a3533ec66" />
+<img width="1366" height="599" alt="Screenshot (293)" src="https://github.com/user-attachments/assets/7f475f7f-fdb2-4396-a970-9c357823d31b" />
 
-<img width="1366" height="768" alt="Screenshot (293)" src="https://github.com/user-attachments/assets/f129fd73-6772-4ebe-a933-26eecb244117" />
+<img width="1366" height="654" alt="Screenshot (294)" src="https://github.com/user-attachments/assets/59aaf4fa-866e-493b-acca-e89e33d88611" />
 
-<img width="1366" height="768" alt="Screenshot (294)" src="https://github.com/user-attachments/assets/4682bca2-99fc-4e02-b328-023e6926b438" />
+
