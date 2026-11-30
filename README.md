@@ -99,22 +99,19 @@ the exact HTTPS website origin, such as `https://support.example.com`, and
 remove local origins. CORS controls which browser origins can read responses;
 it is not authentication or protection against direct API clients.
 
-## Current tradeoffs
+###                          SCREENSHOTS 
 
-This learning version uses a JSON vector file and in-process indexing, not a
-dedicated vector database. Character-based chunking and the 0.68 similarity
-cutoff are starter heuristics checked against only a few sample questions, not
-measured accuracy claims or guarantees. The app has no
-authentication, rate limiting, or multi-user storage, so do not expose it
-publicly as-is. See `LEARNING_GUIDE.md` for limitations and next steps.
 
-## Interview topics to prepare
+<img width="1366" height="768" alt="Screenshot (288)" src="https://github.com/user-attachments/assets/b2b9ad3c-3a69-4ba3-b629-3f5c2f8f981e" />
 
-- Trace a question from the FastAPI route through chunk retrieval and model
-  generation, then explain the returned source passages.
-- Explain why chunk overlap, embeddings, cosine similarity, and source metadata
-  are used.
-- Explain the fallback threshold and why citations do not guarantee accuracy.
-- Explain why the Groq API key is backend-only and how CORS differs from
-  authentication.
-- Discuss when a JSON index should be replaced by a dedicated vector store.
+<img width="1366" height="768" alt="Screenshot (289)" src="https://github.com/user-attachments/assets/9a3bfc58-12b3-4ef7-a54e-d0ef07f206cf" />
+
+<img width="1366" height="768" alt="Screenshot (290)" src="https://github.com/user-attachments/assets/11228c95-e5c1-4c4b-a8c0-b57a91690463" />
+
+<img width="1366" height="768" alt="Screenshot (291)" src="https://github.com/user-attachments/assets/40cd5718-0e68-48b0-8992-775598a61d63" />
+
+<img width="1366" height="768" alt="Screenshot (292)" src="https://github.com/user-attachments/assets/4eb9fc64-ad85-4b7c-8778-9c9a3533ec66" />
+
+<img width="1366" height="768" alt="Screenshot (293)" src="https://github.com/user-attachments/assets/f129fd73-6772-4ebe-a933-26eecb244117" />
+
+<img width="1366" height="768" alt="Screenshot (294)" src="https://github.com/user-attachments/assets/4682bca2-99fc-4e02-b328-023e6926b438" />
